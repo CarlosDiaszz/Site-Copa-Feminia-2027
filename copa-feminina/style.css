@@ -28,3 +28,50 @@ body {
   background: #FFFFFF;
   line-height: 1.5;
 }
+
+/* ---------- Header ---------- */
+header {
+  border-bottom: 1px solid #BDBDBD;
+}
+/* ---------- Header: container ---------- */
+header > div {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 16px 24px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* ---------- Header: logo ---------- */
+header > nav > a{
+  font-weight: 700;
+  font-size: 20px;
+  color: #1F1F1F;
+  text-decoration: none;
+  padding: 10px 0;
+}
+
+/* ---------- Header: menu ---------- */  
+nav ul {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+/* ---------- Header: menu links ---------- */
+nav a {
+  display: inline-block;
+  padding: 12px 14px;
+  color: #1F1F1F;
+  text-decoration: none;
+}
+
+nav a[aria-current="page"] {
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 6px;
+}
