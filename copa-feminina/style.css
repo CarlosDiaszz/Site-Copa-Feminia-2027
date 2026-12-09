@@ -226,7 +226,7 @@ main {
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: 20px;
+  gap: 24px;
 }
 
 #ingressos > div {
@@ -243,4 +243,69 @@ main {
 #ingressos p {
   font-size: 14px;
   color: #444444;
+}
+
+/* ---------- Explorar a Copa (#explore) ---------- */
+#explore {
+  padding: 2px 0 48px;
+}
+
+#explore > h2 {
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+#explore > div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+#explore article {
+  flex: 1 1 280px;
+  border: 1px solid #D4D4D4;
+  background: #FFFFFF;
+  border-radius: 12px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+#explore article h3 {
+  font-size: 18px;
+}
+
+#explore article p {
+  color: #444444;
+  font-size: 14px;
+  flex: 1;
+}
+
+#explore article a {
+  align-self: flex-start;
+  margin-top: 8px;
+  color: #1F1F1F;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+/* ---------- Footer ---------- */
+footer {
+  border-top: 1px solid #E0E0E0;
+  padding: 24px 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  color: #555555;
+  font-size: 13px;
+}
+
+footer a {
+  color: #555555;
+  text-decoration: underline;
 }
